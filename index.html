@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鑫瑞福商贸 | 高定奢石空间 XINRUIFU STONE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        luxury: '#C5A880', 
+                        darkbg: '#09090b', 
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #09090b; color: #e4e4e7; }
+        .glass-nav { background: rgba(9, 9, 11, 0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .hover-scale { transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .hover-scale:hover { transform: scale(1.05); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 4px; }
+    </style>
+</head>
+<body class="antialiased selection:bg-luxury selection:text-black">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-zinc-800/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="text-lg font-serif font-bold tracking-widest text-white">鑫瑞福商贸</span>
+                <span class="text-[10px] tracking-[0.2em] text-zinc-500 font-sans mt-0.5">XINRUIFU STONE</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm text-zinc-400 tracking-wider">
+                <a href="#collection" class="hover:text-white transition-colors">奢石图鉴</a>
+                <a href="#specs" class="hover:text-white transition-colors">物理参数</a>
+                <a href="#contact" class="hover:text-white transition-colors">在线索样</a>
+            </div>
+            <a href="#contact" class="px-6 py-2.5 border border-luxury/40 text-luxury text-sm tracking-wide hover:bg-luxury hover:text-black transition-all duration-500">
+                获取报价
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="./hero.png" alt="Xinruifu Dark Stone Texture" class="w-full h-full object-cover opacity-70" />
+            <div class="absolute inset-0 bg-gradient-to-b from-darkbg/30 via-darkbg/60 to-darkbg"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 flex flex-col items-center mt-16">
+            <span class="text-luxury tracking-[0.4em] text-xs uppercase mb-8 block font-semibold drop-shadow-md">Xinruifu Trading Co., Ltd.</span>
+            <h1 class="text-5xl md:text-7xl font-serif text-white leading-tight mb-8 drop-shadow-2xl">
+                重塑空间<br><span class="text-zinc-300 italic font-light">高定艺术</span>
+            </h1>
+            <p class="text-zinc-400 max-w-lg mx-auto mb-14 font-light leading-relaxed tracking-wide">
+                甄选全球稀缺矿区原石，以极致的自然肌理与奢华金脉，为顶豪大宅注入无可复制的空间灵魂。
+            </p>
+            <a href="#collection" class="bg-white text-black px-12 py-4 text-sm font-bold tracking-widest hover:bg-luxury hover:text-white transition-all duration-500">
+                探索臻选系列
+            </a>
+        </div>
+    </section>
+
+    <section id="collection" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between">
+            <div>
+                <h2 class="text-3xl font-serif text-white mb-4">鑫瑞福 · 典藏图鉴</h2>
+                <div class="w-16 h-[2px] bg-luxury"></div>
+            </div>
+            <p class="text-zinc-500 text-sm tracking-widest mt-6 md:mt-0 uppercase">Exclusive Collections</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+            <div class="md:col-span-7 group overflow-hidden relative h-[600px] bg-zinc-900">
+                <img src="./stone1.png" class="w-full h-full object-cover opacity-85 hover-scale" alt="暗夜流金">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 p-10 w-full">
+                    <span class="text-luxury text-xs tracking-widest uppercase mb-2 block">Premium Dark</span>
+                    <h3 class="text-3xl font-serif text-white">暗夜流金 <span class="text-xl text-zinc-400 font-light ml-2">Obsidian Gold</span></h3>
+                    <p class="text-zinc-400 text-sm mt-3 leading-relaxed max-w-md">深邃的暗调岩底上，贯穿如熔岩般的高反光金丝，带来强烈的视觉冲击与绝对的压场感。</p>
+                </div>
+            </div>
+
+            <div class="md:col-span-5 flex flex-col gap-6">
+                <div class="group overflow-hidden relative h-[288px] bg-zinc-900">
+                    <img src="./stone2.jpg" class="w-full h-full object-cover opacity-90 hover-scale" alt="鱼肚金">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h3 class="text-2xl font-serif text-white">鱼肚金 <span class="text-lg text-zinc-400 font-light ml-2">Calacatta Gold</span></h3>
+                        <p class="text-zinc-400 text-sm mt-2">意大利矿区直采，无暇白底游走纯正金脉。</p>
+                    </div>
+                </div>
+                <div class="group overflow-hidden relative h-[288px] bg-zinc-900">
+                    <img src="./stone3.jpg" class="w-full h-full object-cover opacity-90 hover-scale" alt="雪花白">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h3 class="text-2xl font-serif text-white">卡拉拉白 <span class="text-lg text-zinc-400 font-light ml-2">Carrara White</span></h3>
+                        <p class="text-zinc-400 text-sm mt-2">经典水墨灰纹，极简大宅空间的首选。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs" class="py-32 bg-zinc-900/40 border-y border-zinc-800/50">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+            <div class="order-2 md:order-1 relative h-[450px] overflow-hidden group">
+                <img src="./stone1.png" class="w-full h-full object-cover opacity-60 scale-110 group-hover:scale-125 transition-transform duration-1000" alt="Texture Details">
+                <div class="absolute inset-0 border border-zinc-700 m-6 flex items-center justify-center backdrop-blur-sm bg-black/10">
+                    <span class="text-white tracking-[0.3em] text-sm uppercase bg-black/50 px-6 py-2">显微级晶体结构放大</span>
+                </div>
+            </div>
+
+            <div class="order-1 md:order-2">
+                <h2 class="text-3xl font-serif text-white mb-6">极致的物理表现</h2>
+                <p class="text-zinc-400 font-light leading-relaxed mb-10">
+                    鑫瑞福不仅苛求视觉的美学张力，更注重石材在实际工程中的耐久性。我们的高定系列在各项核心指标上均呈现卓越品质。
+                </p>
+                
+                <div class="space-y-8">
+                    <div>
+                        <div class="flex justify-between text-sm mb-2"><span class="text-zinc-300 tracking-wide">莫氏硬度 (Mohs Hardness)</span><span class="text-luxury font-mono">6.5 - 7.0</span></div>
+                        <div class="h-[2px] w-full bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-luxury w-[85%]"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-2"><span class="text-zinc-300 tracking-wide">抗压强度 (Compressive Strength)</span><span class="text-luxury font-mono">130 MPa</span></div>
+                        <div class="h-[2px] w-full bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-luxury w-[90%]"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-2"><span class="text-zinc-300 tracking-wide">极低吸水率 (Water Absorption)</span><span class="text-luxury font-mono">&lt; 0.15%</span></div>
+                        <div class="h-[2px] w-full bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-zinc-500 w-[15%]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6 max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl font-serif text-white mb-4">开启您的专属方案</h2>
+        <p class="text-zinc-400 mb-12 font-light tracking-wide">鑫瑞福商贸提供从矿区直采到落地排版的全链路服务。留下需求，我们将为您邮寄专属实体样块。</p>
+        
+        <form class="space-y-10 text-left">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="relative">
+                    <input type="text" placeholder="您的称呼 Name" class="w-full bg-transparent border-b border-zinc-700 py-3 text-white focus:outline-none focus:border-luxury transition-colors placeholder-zinc-600 text-sm tracking-wide">
+                </div>
+                <div class="relative">
+                    <input type="tel" placeholder="联系电话 Phone" class="w-full bg-transparent border-b border-zinc-700 py-3 text-white focus:outline-none focus:border-luxury transition-colors placeholder-zinc-600 text-sm tracking-wide">
+                </div>
+            </div>
+            <div class="relative">
+                <select class="w-full bg-transparent border-b border-zinc-700 py-3 text-zinc-400 focus:outline-none focus:border-luxury transition-colors appearance-none text-sm tracking-wide">
+                    <option value="" disabled selected>请选择您感兴趣的石材系列</option>
+                    <option value="obsidian">暗夜流金 Obsidian Gold</option>
+                    <option value="calacatta">鱼肚金 Calacatta Gold</option>
+                    <option value="carrara">卡拉拉白 Carrara White</option>
+                    <option value="other">需要鑫瑞福顾问推荐</option>
+                </select>
+            </div>
+            <button type="button" class="w-full bg-luxury text-black py-4 mt-8 font-bold tracking-widest hover:bg-white transition-all duration-500">
+                提交询价与索样 / SUBMIT REQUEST
+            </button>
+        </form>
+    </section>
+
+    <footer class="border-t border-zinc-800/50 py-12 text-center text-zinc-600 text-xs tracking-widest flex flex-col items-center">
+        <div class="text-lg font-serif font-bold text-zinc-500 mb-4">鑫瑞福商贸</div>
+        <p>&copy; 2026 鑫瑞福商贸有限公司 XINRUIFU TRADING CO., LTD. ALL RIGHTS RESERVED.</p>
+        <p class="mt-2 text-zinc-700">全球臻选矿区 · 顶豪空间艺术</p>
+    </footer>
+
+</body>
+</html>
